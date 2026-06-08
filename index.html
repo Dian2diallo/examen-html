@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - PAMECAS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .text-pamecas { color: #006633; }
+        .bg-pamecas { background-color: #006633; }
+        .bg-pamecas-light { background-color: #e6f0ec; }
+        .btn-pamecas { background-color: #006633; color: white; }
+        .btn-pamecas:hover { background-color: #004d26; color: white; }
+        .hero-section {
+            height: 85vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('img/slider1.png') center/cover;
+        }
+        .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .line-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+        .stat-card { border-left: 5px solid #006633; }
+    </style>
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-pamecas shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-black fs-3" href="index.html"><img src="img/Drapeau_S_n_gal_1.jpg" alt="PAMECAS logo" class="me-2" style="width:40px;height:auto;">PAMECAS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase small fw-bold align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="actualites.html">Actualités</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="offresDropdown" role="button" data-bs-toggle="dropdown">Nos Offres</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="membres-individuels.html">Membres Individuels</a></li>
+                            <li><a class="dropdown-item" href="pme-entreprises.html">PME & Entreprises</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="credit-agricole.html">Crédit Agricole</a></li>
+                            <li><a class="dropdown-item" href="credit-habitat.html">Crédit Habitat</a></li>
+                            <li><a class="dropdown-item" href="credits-individuels.html">Crédits Individuels</a></li>
+                            <li><a class="dropdown-item" href="credits-solidaires.html">Crédits Solidaires</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="formations.html">Formations</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="docsDropdown" role="button" data-bs-toggle="dropdown">Documents</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="formulaires.html">Formulaires</a></li>
+                            <li><a class="dropdown-item" href="rapports-annuels.html">Rapports Annuels</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="partenaires.html">Partenaires</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0 w-100 w-lg-auto">
+                        <a class="btn btn-warning btn-sm fw-bold px-3 text-dark w-100" href="dashboard.html">Mon Espace</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section d-flex align-items-center justify-content-center text-white">
+        <div class="container text-center px-3">
+            <h1 class="display-3 fw-black mb-4 lh-sm"></h1>
+            <p class="lead mb-5 fw-light text-light text-opacity-75 max-w-3xl mx-auto" style="max-width: 800px;">
+               
+            </p>
+            <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+                <a href="dashboard.html" class="btn btn-warning btn-lg px-4 fw-bold text-dark shadow-sm">Accéder à mon espace membre</a>
+                <a href="contact.html" class="btn btn-outline-light btn-lg px-4 fw-semibold">Nous contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-5 py-4">
+        <div class="row g-4 text-center">
+            <div class="col-6 col-md-3">
+                <div class="bg-white p-4 rounded-4 shadow-sm stat-card">
+                    <h3 class="fw-black text-pamecas display-6 mb-1"></h3>
+                    <p class="text-muted small mb-0 uppercase fw-bold"></p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="bg-white p-4 rounded-4 shadow-sm stat-card">
+                    <h3 class="fw-black text-pamecas display-6 mb-1"></h3>
+                    <p class="text-muted small mb-0 uppercase fw-bold"></p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="bg-white p-4 rounded-4 shadow-sm stat-card">
+                    <h3 class="fw-black text-pamecas display-6 mb-1">50+</h3>
+                    <p class="text-muted small mb-0 uppercase fw-bold">Points de vente</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="bg-white p-4 rounded-4 shadow-sm stat-card">
+                    <h3 class="fw-black text-pamecas display-6 mb-1">25M+</h3>
+                    <p class="text-muted small mb-0 uppercase fw-bold">Financements Octroyés</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-5 py-4">
+        <div class="d-flex justify-content-between align-items-end mb-4">
+            <h2 class="fw-bold text-dark mb-0 display-6">Dernières Actualités</h2>
+            <a href="actualites.html" class="text-pamecas fw-bold text-decoration-none">Voir tout →</a>
+        </div>
+        <div class="row g-4">
+            <div class="col-12 col-md-4">
+                <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                    <img src="img/slider2.png" class="card-img-top object-fit-cover" style="height: 200px;" alt="Actualité">
+                    <div class="card-body p-4">
+                        <span class="badge bg-pamecas-light text-pamecas text-uppercase mb-2 font-bold">Information</span>
+                        <h5 class="card-title fw-bold text-dark line-clamp-2">Publication officielle PAMECAS</h5>
+                        <p class="card-text text-muted small line-clamp-3">L'Union des Caisses d'Épargne et de Crédit PAMECAS continue de déployer ses efforts d'inclusion financière sur l'ensemble du territoire national.</p>
+                        <a href="article-detail.html?id=1" class="text-pamecas fw-bold text-decoration-none small mt-3 d-inline-block">Lire la suite →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                    <img src="img/slider4.png" class="card-img-top object-fit-cover" style="height: 200px;" alt="Actualité">
+                    <div class="card-body p-4">
+                        <span class="badge bg-pamecas-light text-pamecas text-uppercase mb-2 font-bold">Secteur Rural</span>
+                        <h5 class="card-title fw-bold text-dark line-clamp-2">Lancement du Crédit Agricole Campagne 2026</h5>
+                        <p class="card-text text-muted small line-clamp-3">Découvrez nos nouvelles modalités d'accompagnement financier adaptées aux réalités du calendrier des récoltes et aux coopératives.</p>
+                        <a href="credit-agricole.html" class="text-pamecas fw-bold text-decoration-none small mt-3 d-inline-block">Lire la suite →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                    <img src="img/slider5.png" class="card-img-top object-fit-cover" style="height: 200px;" alt="Actualité">
+                    <div class="card-body p-4">
+                        <span class="badge bg-pamecas-light text-pamecas text-uppercase mb-2 font-bold">Financement</span>
+                        <h5 class="card-title fw-bold text-dark line-clamp-2">Nouveautés sur les Crédits Solidaires</h5>
+                        <p class="card-text text-muted small line-clamp-3">PAMECAS renforce son appui aux groupements de femmes et GIE avec des plafonds de financement rehaussés pour l'autonomisation locale.</p>
+                        <a href="credits-solidaires.html" class="text-pamecas fw-bold text-decoration-none small mt-3 d-inline-block">Lire la suite →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center"><p class="mb-0 small">� 2026 Union des Caisses PAMECAS. Tous droits r�serv�s.</p></div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

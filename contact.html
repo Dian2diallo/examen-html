@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - PAMECAS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .text-pamecas { color: #006633; }
+        .bg-pamecas { background-color: #006633; }
+        .bg-pamecas-light { background-color: #e6f0ec; }
+        .btn-pamecas { background-color: #006633; color: white; }
+        .btn-pamecas:hover { background-color: #004d26; color: white; }
+        .hero-section {
+            height: 85vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('img/slider1.png') center/cover;
+        }
+        .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .line-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+        .stat-card { border-left: 5px solid #006633; }
+    </style>
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-pamecas shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-black fs-3" href="index.html"><img src="img/Drapeau_S_n_gal_1.jpg" alt="PAMECAS logo" class="me-2" style="width:40px;height:auto;">PAMECAS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase small fw-bold align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="actualites.html">ActualitÃ©s</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="offresDropdown" role="button" data-bs-toggle="dropdown">Nos Offres</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="membres-individuels.html">Membres Individuels</a></li>
+                            <li><a class="dropdown-item" href="pme-entreprises.html">PME & Entreprises</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="credit-agricole.html">CrÃ©dit Agricole</a></li>
+                            <li><a class="dropdown-item" href="credit-habitat.html">CrÃ©dit Habitat</a></li>
+                            <li><a class="dropdown-item" href="credits-individuels.html">CrÃ©dits Individuels</a></li>
+                            <li><a class="dropdown-item" href="credits-solidaires.html">CrÃ©dits Solidaires</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="formations.html">Formations</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="docsDropdown" role="button" data-bs-toggle="dropdown">Documents</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="formulaires.html">Formulaires</a></li>
+                            <li><a class="dropdown-item" href="rapports-annuels.html">Rapports Annuels</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="partenaires.html">Partenaires</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0 w-100 w-lg-auto">
+                        <a class="btn btn-warning btn-sm fw-bold px-3 text-dark w-100" href="dashboard.html">Mon Espace</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5 py-4">
+        <div class="text-center mb-5">
+            <h1 class="fw-black text-dark display-5">Contactez PAMECAS</h1>
+        </div>
+
+        <div class="row g-4 mb-5">
+            <div class="col-12 col-lg-4">
+                <div class="bg-white p-4 rounded-4 shadow-sm border border-light">
+                    <h3 class="fs-5 fw-bold text-dark border-b pb-2 mb-4">Nos CoordonnÃ©es</h3>
+                    <div class="mb-4">
+                        <h4 class="fw-bold text-pamecas small text-uppercase mb-1">SiÃ¨ge Social</h4>
+                        <p class="text-muted small">Immeuble PAMECAS, Mermoz Pyrotechnie, Dakar, SÃ©nÃ©gal.</p>
+                    </div>
+                    <div>
+                        <h4 class="fw-bold text-pamecas small text-uppercase mb-1">TÃ©lÃ©phone</h4>
+                        <p class="text-muted small">+221 33 859 00 00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-8">
+                <div class="bg-white p-4 rounded-4 shadow-sm border border-light">
+                    <h3 class="fs-5 fw-bold text-dark border-b pb-2 mb-4">Envoyer un message</h3>
+                    <form action="#" method="POST">
+                        <div class="mb-3">
+                            <label class="form-label text-muted small fw-bold">Nom Complet</label>
+                            <input type="text" required class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-muted small fw-bold">Sujet</label>
+                            <select class="form-select">
+                                <option value="credit">CrÃ©dit</option>
+                                <option value="epargne">Ã‰pargne</option>
+                                <option value="reclamation">RÃ©clamation</option>
+                            </select>
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label text-muted small fw-bold">Message</label>
+                            <textarea rows="4" required class="form-control"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-pamecas w-100 py-2 fw-bold shadow-sm">Envoyer</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-100 rounded-4 overflow-hidden border shadow-sm" style="height: 400px;">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3859.222384210642!2d-17.4725063!3d14.6999231!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec172b535fa1501%3A0x63a8a3a9df8e3f9a!2sMermoz%2C%20Dakar%2C%20S%C3%A9n%C3%A9gal!5e0!3m2!1sfr!2sfr!4v1710000000000!5m2!1sfr!2sfr" class="w-100 h-100 border-0" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </div>
+
+        <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center"><p class="mb-0 small">© 2026 Union des Caisses PAMECAS. Tous droits réservés.</p></div>
+    </footer>
+</body>
+</html>
+
